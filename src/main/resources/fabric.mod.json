@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "realmcraft_rts",
+  "version": "${version}",
+  "name": "Realmcraft RTS",
+  "description": "RTS strategy mod for Minecraft 1.21.1 Fabric with NPC unit classes, squad commands, base building, strategic world map, tech tree, quests, multiplayer battle sync, and spatial hash optimization.",
+  "authors": [
+    "Realmcraft Studio"
+  ],
+  "contact": {
+    "homepage": "https://realmcraft-rts.local"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.realmcraft.rts.RealmcraftRtsMod"
+    ],
+    "client": [
+      "com.realmcraft.rts.client.RealmcraftRtsClient"
+    ]
+  },
+  "mixins": [
+    "realmcraft_rts.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
